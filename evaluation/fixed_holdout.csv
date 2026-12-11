@@ -1,0 +1,31 @@
+request_text,actual_category
+I want to report my lost bank card.,Card issue
+I need a copy of my latest bank statement.,Account information
+Can you provide information about your services?,Other / review
+I need assistance with my ATM withdrawal limit.,Card issue
+I think I am being targeted by a banking scam.,Fraud concern
+The cash machine swallowed my card.,Card issue
+I received a fake banking website link.,Fraud concern
+The payment confirmation does not appear.,Payment or transfer
+Please clarify the service charge on my account.,Account information
+The chip on my card is not being recognised.,Card issue
+I need help recovering my online banking username.,Account access
+Where can I view my monthly account summary?,Account information
+How do I obtain my account details?,Account information
+What is the current interest rate on my savings account?,Account information
+The ATM retained my debit card.,Card issue
+My account may be involved in an identity theft attempt.,Fraud concern
+I have a question that does not fit the listed categories.,Other / review
+I received a suspicious message asking for my OTP.,Fraud concern
+I cannot authenticate my internet banking session.,Account access
+My bill payment failed yesterday.,Payment or transfer
+I need help understanding a banking procedure.,Other / review
+I was charged but the payment was unsuccessful.,Payment or transfer
+Please tell me the location of your nearest branch.,Other / review
+I need to check the status of a bank transfer.,Payment or transfer
+I would like to know your branch opening hours.,Other / review
+My bank transfer has not reached the beneficiary.,Payment or transfer
+How can I reset my banking password?,Account access
+Someone used my card without my knowledge.,Fraud concern
+I changed my phone number and cannot receive login codes.,Account access
+The application keeps signing me out.,Account access

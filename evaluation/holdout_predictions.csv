@@ -1,0 +1,31 @@
+request_text,actual_category,predicted_category,confidence
+I want to report my lost bank card.,Card issue,Card issue,0.3156883193226281
+I need a copy of my latest bank statement.,Account information,Account information,0.365681444458672
+Can you provide information about your services?,Other / review,Other / review,0.5460922126688053
+I need assistance with my ATM withdrawal limit.,Card issue,Card issue,0.2928116827891878
+I think I am being targeted by a banking scam.,Fraud concern,Fraud concern,0.28509085562497205
+The cash machine swallowed my card.,Card issue,Card issue,0.6356319426216397
+I received a fake banking website link.,Fraud concern,Fraud concern,0.29436613958281516
+The payment confirmation does not appear.,Payment or transfer,Payment or transfer,0.35216058262299366
+Please clarify the service charge on my account.,Account information,Account information,0.39066956571537725
+The chip on my card is not being recognised.,Card issue,Card issue,0.5057028971700829
+I need help recovering my online banking username.,Account access,Account access,0.46134123788186027
+Where can I view my monthly account summary?,Account information,Account information,0.3713511990948075
+How do I obtain my account details?,Account information,Account information,0.3848809601607603
+What is the current interest rate on my savings account?,Account information,Account information,0.614736945650886
+The ATM retained my debit card.,Card issue,Card issue,0.7372529024137154
+My account may be involved in an identity theft attempt.,Fraud concern,Fraud concern,0.38143890900332755
+I have a question that does not fit the listed categories.,Other / review,Payment or transfer,0.20116781614706356
+I received a suspicious message asking for my OTP.,Fraud concern,Fraud concern,0.41120846262257543
+I cannot authenticate my internet banking session.,Account access,Account access,0.5107475373682302
+My bill payment failed yesterday.,Payment or transfer,Payment or transfer,0.5141965572053044
+I need help understanding a banking procedure.,Other / review,Other / review,0.24948430515295805
+I was charged but the payment was unsuccessful.,Payment or transfer,Payment or transfer,0.5572811088731381
+Please tell me the location of your nearest branch.,Other / review,Other / review,0.47374396435724414
+I need to check the status of a bank transfer.,Payment or transfer,Payment or transfer,0.26240058664649435
+I would like to know your branch opening hours.,Other / review,Other / review,0.572426680805537
+My bank transfer has not reached the beneficiary.,Payment or transfer,Payment or transfer,0.5360490427377866
+How can I reset my banking password?,Account access,Account access,0.3578097800683676
+Someone used my card without my knowledge.,Fraud concern,Card issue,0.38279848406152517
+I changed my phone number and cannot receive login codes.,Account access,Account access,0.34609161587331694
+The application keeps signing me out.,Account access,Account access,0.3238713705439065

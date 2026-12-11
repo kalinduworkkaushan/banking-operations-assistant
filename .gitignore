@@ -1,0 +1,26 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+*.bak
+*.backup
+app.py.priority_backup
+app_streamlit_backup.py
+*.repair_backup# Legacy and baseline files
+/app.py
+/data/baseline_train.csv
+/data/training_requests.baseline.csv
+/evaluation/holdout_predictions.baseline.csv
+/models/banking_classifier.baseline.joblib
+/models/model_metadata.baseline.json
+
+/src/predict.py.repair_backup

@@ -1,0 +1,121 @@
+request_id,request_text,category
+TRAIN-0001,My debit card is not working at the ATM.,Card issue
+TRAIN-0002,I need to replace my damaged bank card.,Card issue
+TRAIN-0003,My credit card was declined at a shop.,Card issue
+TRAIN-0004,The ATM retained my debit card.,Card issue
+TRAIN-0005,I cannot withdraw cash using my card.,Card issue
+TRAIN-0006,My new debit card has not arrived.,Card issue
+TRAIN-0007,I want to report my lost bank card.,Card issue
+TRAIN-0008,My card is blocked and I cannot make purchases.,Card issue
+TRAIN-0009,The chip on my card is not being recognised.,Card issue
+TRAIN-0010,I need help resetting my card PIN.,Card issue
+TRAIN-0011,My contactless card payment is failing.,Card issue
+TRAIN-0012,The ATM did not dispense cash after accepting my card.,Card issue
+TRAIN-0013,My debit card expired and I need a replacement.,Card issue
+TRAIN-0014,I cannot use my card for online purchases.,Card issue
+TRAIN-0015,My card keeps getting declined despite having funds.,Card issue
+TRAIN-0016,I received an error when activating my new card.,Card issue
+TRAIN-0017,I want to know the status of my replacement card.,Card issue
+TRAIN-0018,The cash machine swallowed my card.,Card issue
+TRAIN-0019,My card payment terminal says transaction declined.,Card issue
+TRAIN-0020,I need assistance with my ATM withdrawal limit.,Card issue
+TRAIN-0021,I forgot my online banking password.,Account access
+TRAIN-0022,My internet banking account is locked.,Account access
+TRAIN-0023,I cannot log into the mobile banking application.,Account access
+TRAIN-0024,The OTP is not arriving on my phone.,Account access
+TRAIN-0025,I cannot access my online banking account.,Account access
+TRAIN-0026,My login credentials are not being accepted.,Account access
+TRAIN-0027,How can I reset my banking password?,Account access
+TRAIN-0028,The application keeps signing me out.,Account access
+TRAIN-0029,I am unable to complete the login verification.,Account access
+TRAIN-0030,My account access was temporarily suspended.,Account access
+TRAIN-0031,I changed my phone number and cannot receive login codes.,Account access
+TRAIN-0032,The sign in page keeps showing an error.,Account access
+TRAIN-0033,I cannot authenticate my internet banking session.,Account access
+TRAIN-0034,My mobile banking app says invalid password.,Account access
+TRAIN-0035,I need help recovering my online banking username.,Account access
+TRAIN-0036,The one time password has expired before I received it.,Account access
+TRAIN-0037,I am locked out after several failed login attempts.,Account access
+TRAIN-0038,My banking application will not let me sign in.,Account access
+TRAIN-0039,I cannot complete two factor authentication.,Account access
+TRAIN-0040,Please help me restore access to digital banking.,Account access
+TRAIN-0041,My bank transfer has not reached the beneficiary.,Payment or transfer
+TRAIN-0042,A scheduled payment was not processed.,Payment or transfer
+TRAIN-0043,I need help making an international remittance.,Payment or transfer
+TRAIN-0044,My standing order was not executed.,Payment or transfer
+TRAIN-0045,The money transfer is still pending.,Payment or transfer
+TRAIN-0046,I sent money to the wrong beneficiary.,Payment or transfer
+TRAIN-0047,My bill payment failed yesterday.,Payment or transfer
+TRAIN-0048,The recipient has not received my transfer.,Payment or transfer
+TRAIN-0049,I need to check the status of a bank transfer.,Payment or transfer
+TRAIN-0050,My scheduled utility payment was missed.,Payment or transfer
+TRAIN-0051,A transaction is pending longer than expected.,Payment or transfer
+TRAIN-0052,I want to cancel a transfer that has not completed.,Payment or transfer
+TRAIN-0053,The payment confirmation does not appear.,Payment or transfer
+TRAIN-0054,My beneficiary registration is not working.,Payment or transfer
+TRAIN-0055,I was charged but the payment was unsuccessful.,Payment or transfer
+TRAIN-0056,My salary transfer has not appeared in the account.,Payment or transfer
+TRAIN-0057,How do I set up a recurring payment?,Payment or transfer
+TRAIN-0058,The bank transfer reference is not showing.,Payment or transfer
+TRAIN-0059,I need assistance with an overseas payment.,Payment or transfer
+TRAIN-0060,My standing instruction appears to have failed.,Payment or transfer
+TRAIN-0061,I noticed an unauthorized transaction on my account.,Fraud concern
+TRAIN-0062,Someone appears to have stolen my banking details.,Fraud concern
+TRAIN-0063,I received a suspicious message asking for my OTP.,Fraud concern
+TRAIN-0064,I think I am being targeted by a banking scam.,Fraud concern
+TRAIN-0065,There is an unknown card transaction I did not make.,Fraud concern
+TRAIN-0066,I clicked a phishing link claiming to be from my bank.,Fraud concern
+TRAIN-0067,Someone may have accessed my account without permission.,Fraud concern
+TRAIN-0068,I want to report a suspected fraudulent transfer.,Fraud concern
+TRAIN-0069,My card details may have been compromised.,Fraud concern
+TRAIN-0070,I received a suspicious call requesting my PIN.,Fraud concern
+TRAIN-0071,I did not authorize this withdrawal.,Fraud concern
+TRAIN-0072,I think someone is impersonating a bank employee.,Fraud concern
+TRAIN-0073,There is an unfamiliar payment on my statement.,Fraud concern
+TRAIN-0074,I received a fake banking website link.,Fraud concern
+TRAIN-0075,My account may be involved in an identity theft attempt.,Fraud concern
+TRAIN-0076,I suspect a scam involving a money transfer.,Fraud concern
+TRAIN-0077,Someone used my card without my knowledge.,Fraud concern
+TRAIN-0078,I want to report a possible account takeover.,Fraud concern
+TRAIN-0079,I received an email asking me to reveal my password.,Fraud concern
+TRAIN-0080,My banking information may have been exposed.,Fraud concern
+TRAIN-0081,I need a copy of my latest bank statement.,Account information
+TRAIN-0082,What is the current interest rate on my savings account?,Account information
+TRAIN-0083,Please explain the monthly account maintenance fee.,Account information
+TRAIN-0084,How can I check my account balance?,Account information
+TRAIN-0085,I need information about my account charges.,Account information
+TRAIN-0086,Where can I download my transaction statement?,Account information
+TRAIN-0087,Please explain the minimum balance requirement.,Account information
+TRAIN-0088,I want to know the interest earned on my savings.,Account information
+TRAIN-0089,How do I obtain my account details?,Account information
+TRAIN-0090,I need a statement for the previous month.,Account information
+TRAIN-0091,What fees apply to my current account?,Account information
+TRAIN-0092,Please clarify the service charge on my account.,Account information
+TRAIN-0093,I want to understand the balance shown in my account.,Account information
+TRAIN-0094,How can I request an account confirmation letter?,Account information
+TRAIN-0095,I need details about my savings account benefits.,Account information
+TRAIN-0096,Please provide information about bank transfer fees.,Account information
+TRAIN-0097,I want to know my account opening date.,Account information
+TRAIN-0098,Where can I view my monthly account summary?,Account information
+TRAIN-0099,How do I obtain a bank balance confirmation?,Account information
+TRAIN-0100,Please explain the charges listed on my statement.,Account information
+TRAIN-0101,I would like to submit a general complaint.,Other / review
+TRAIN-0102,Can someone explain how the branch queue system works?,Other / review
+TRAIN-0103,I want to provide feedback about the service.,Other / review
+TRAIN-0104,Please tell me the location of your nearest branch.,Other / review
+TRAIN-0105,I need information about your banking services.,Other / review
+TRAIN-0106,How can I update my contact information at a branch?,Other / review
+TRAIN-0107,I would like to speak with a customer service representative.,Other / review
+TRAIN-0108,I have a question that does not fit the listed categories.,Other / review
+TRAIN-0109,Please explain the process for opening a new account.,Other / review
+TRAIN-0110,I want to make an appointment with a bank officer.,Other / review
+TRAIN-0111,The banking website is displaying an unusual error.,Other / review
+TRAIN-0112,I need assistance with a general banking enquiry.,Other / review
+TRAIN-0113,Please direct my complaint to the appropriate department.,Other / review
+TRAIN-0114,I would like to know your branch opening hours.,Other / review
+TRAIN-0115,I need help understanding a banking procedure.,Other / review
+TRAIN-0116,Can you provide information about your services?,Other / review
+TRAIN-0117,I want to report a problem with the bank website.,Other / review
+TRAIN-0118,Please arrange for a representative to contact me.,Other / review
+TRAIN-0119,I have a question about your customer service process.,Other / review
+TRAIN-0120,I need help with an enquiry not covered by the available options.,Other / review

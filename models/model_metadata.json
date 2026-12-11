@@ -1,0 +1,18 @@
+{
+  "model": "TF-IDF + Logistic Regression",
+  "training_examples": 270,
+  "holdout_examples": 30,
+  "categories": [
+    "Account access",
+    "Account information",
+    "Card issue",
+    "Fraud concern",
+    "Other / review",
+    "Payment or transfer"
+  ],
+  "random_state": 42,
+  "dataset_type": "Manually authored synthetic examples",
+  "evaluation_protocol": "Fixed original 30-example stratified holdout",
+  "accuracy": 0.9333333333333333,
+  "macro_f1": 0.9326599326599326
+}

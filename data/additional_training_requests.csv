@@ -1,0 +1,181 @@
+request_id,request_text,category
+ADDITIONAL-0001,My debit card is being declined at every merchant.,Card issue
+ADDITIONAL-0002,The ATM shows an error when I insert my card.,Card issue
+ADDITIONAL-0003,I entered the wrong PIN and my card stopped working.,Card issue
+ADDITIONAL-0004,My replacement debit card arrived but is not activated.,Card issue
+ADDITIONAL-0005,The magnetic stripe on my card is damaged.,Card issue
+ADDITIONAL-0006,My card is not working for contactless purchases.,Card issue
+ADDITIONAL-0007,I cannot withdraw the permitted daily cash limit.,Card issue
+ADDITIONAL-0008,The ATM displayed a cash dispensing error.,Card issue
+ADDITIONAL-0009,I need to change the PIN associated with my debit card.,Card issue
+ADDITIONAL-0010,My card has been retained by an ATM.,Card issue
+ADDITIONAL-0011,I lost my credit card while travelling.,Card issue
+ADDITIONAL-0012,My debit card was stolen and I need it blocked.,Card issue
+ADDITIONAL-0013,My new card is showing as inactive.,Card issue
+ADDITIONAL-0014,I cannot activate my replacement card.,Card issue
+ADDITIONAL-0015,The ATM returned my card but did not dispense cash.,Card issue
+ADDITIONAL-0016,My card is damaged and I need a new one.,Card issue
+ADDITIONAL-0017,The bank card reader cannot detect my chip.,Card issue
+ADDITIONAL-0018,My card transaction is declined even though the card is active.,Card issue
+ADDITIONAL-0019,I need to report a card that I misplaced.,Card issue
+ADDITIONAL-0020,My debit card has reached its expiry date.,Card issue
+ADDITIONAL-0021,The ATM says my withdrawal limit has been exceeded.,Card issue
+ADDITIONAL-0022,My card is blocked after entering an incorrect PIN.,Card issue
+ADDITIONAL-0023,I cannot make an online purchase using my debit card.,Card issue
+ADDITIONAL-0024,My replacement card delivery has been delayed.,Card issue
+ADDITIONAL-0025,The ATM did not return my card after the transaction.,Card issue
+ADDITIONAL-0026,I need assistance with a damaged credit card.,Card issue
+ADDITIONAL-0027,My card is not being recognised by payment terminals.,Card issue
+ADDITIONAL-0028,I want to temporarily block my missing debit card.,Card issue
+ADDITIONAL-0029,My card activation request is unsuccessful.,Card issue
+ADDITIONAL-0030,I cannot use my debit card at foreign ATMs.,Card issue
+ADDITIONAL-0031,I cannot remember the password for mobile banking.,Account access
+ADDITIONAL-0032,My internet banking login keeps failing.,Account access
+ADDITIONAL-0033,The banking app rejects my correct login details.,Account access
+ADDITIONAL-0034,I am unable to receive the verification code.,Account access
+ADDITIONAL-0035,My online banking profile has been locked.,Account access
+ADDITIONAL-0036,How can I recover my forgotten username?,Account access
+ADDITIONAL-0037,I cannot sign in after changing my password.,Account access
+ADDITIONAL-0038,The login verification code keeps expiring.,Account access
+ADDITIONAL-0039,My mobile banking session terminates unexpectedly.,Account access
+ADDITIONAL-0040,I am unable to access internet banking from my new phone.,Account access
+ADDITIONAL-0041,The application says my user ID is invalid.,Account access
+ADDITIONAL-0042,I have forgotten my digital banking credentials.,Account access
+ADDITIONAL-0043,My account is temporarily locked after failed login attempts.,Account access
+ADDITIONAL-0044,I cannot complete the security verification during login.,Account access
+ADDITIONAL-0045,The banking application keeps returning me to the login screen.,Account access
+ADDITIONAL-0046,I need to reset my internet banking password.,Account access
+ADDITIONAL-0047,I am not receiving the OTP required to sign in.,Account access
+ADDITIONAL-0048,My registered mobile number is no longer available for login verification.,Account access
+ADDITIONAL-0049,I cannot log in after reinstalling the banking app.,Account access
+ADDITIONAL-0050,The authentication process fails every time I sign in.,Account access
+ADDITIONAL-0051,My online banking access appears to be disabled.,Account access
+ADDITIONAL-0052,The banking website does not accept my username.,Account access
+ADDITIONAL-0053,I cannot access my account through the mobile application.,Account access
+ADDITIONAL-0054,How do I unlock my digital banking profile?,Account access
+ADDITIONAL-0055,My password reset link is not working.,Account access
+ADDITIONAL-0056,I am having trouble setting up two factor authentication.,Account access
+ADDITIONAL-0057,The app asks me to authenticate repeatedly.,Account access
+ADDITIONAL-0058,I cannot access mobile banking while travelling.,Account access
+ADDITIONAL-0059,My internet banking account was suspended after several login attempts.,Account access
+ADDITIONAL-0060,I need help restoring my online banking access.,Account access
+ADDITIONAL-0061,My online transfer is still showing as pending.,Payment or transfer
+ADDITIONAL-0062,The beneficiary says the transferred money has not arrived.,Payment or transfer
+ADDITIONAL-0063,I was debited twice for the same bill payment.,Payment or transfer
+ADDITIONAL-0064,My utility bill payment was rejected.,Payment or transfer
+ADDITIONAL-0065,A scheduled loan payment was not deducted.,Payment or transfer
+ADDITIONAL-0066,I accidentally transferred money to an incorrect account.,Payment or transfer
+ADDITIONAL-0067,How can I trace an international money transfer?,Payment or transfer
+ADDITIONAL-0068,My recurring payment instruction was not completed.,Payment or transfer
+ADDITIONAL-0069,The transfer amount was deducted but the recipient received nothing.,Payment or transfer
+ADDITIONAL-0070,I need to know whether my payment has been processed.,Payment or transfer
+ADDITIONAL-0071,My mobile bill payment is stuck in processing.,Payment or transfer
+ADDITIONAL-0072,The bank charged me for a transfer that failed.,Payment or transfer
+ADDITIONAL-0073,I want to stop a scheduled bank transfer.,Payment or transfer
+ADDITIONAL-0074,My overseas remittance has not reached its destination.,Payment or transfer
+ADDITIONAL-0075,The beneficiary details are not being accepted.,Payment or transfer
+ADDITIONAL-0076,I made a payment but did not receive confirmation.,Payment or transfer
+ADDITIONAL-0077,My standing order was skipped this month.,Payment or transfer
+ADDITIONAL-0078,The same payment appears twice in my transaction history.,Payment or transfer
+ADDITIONAL-0079,My loan instalment payment was unsuccessful.,Payment or transfer
+ADDITIONAL-0080,I need help tracking a delayed fund transfer.,Payment or transfer
+ADDITIONAL-0081,The payment was deducted but the merchant says it failed.,Payment or transfer
+ADDITIONAL-0082,I want to enquire about the processing time for a transfer.,Payment or transfer
+ADDITIONAL-0083,My scheduled rent payment was not executed.,Payment or transfer
+ADDITIONAL-0084,The bank transfer was returned to my account.,Payment or transfer
+ADDITIONAL-0085,I need to update the beneficiary for a future transfer.,Payment or transfer
+ADDITIONAL-0086,My international payment is awaiting processing.,Payment or transfer
+ADDITIONAL-0087,The transfer confirmation reference is missing.,Payment or transfer
+ADDITIONAL-0088,I submitted a payment but it remains incomplete.,Payment or transfer
+ADDITIONAL-0089,My standing instruction was processed for the wrong amount.,Payment or transfer
+ADDITIONAL-0090,I need to cancel a pending bill payment.,Payment or transfer
+ADDITIONAL-0091,I found a transaction on my statement that I did not make.,Fraud concern
+ADDITIONAL-0092,Someone contacted me pretending to be a bank representative.,Fraud concern
+ADDITIONAL-0093,I shared my OTP with someone claiming to work for the bank.,Fraud concern
+ADDITIONAL-0094,A suspicious person requested my debit card PIN.,Fraud concern
+ADDITIONAL-0095,I believe my internet banking credentials have been stolen.,Fraud concern
+ADDITIONAL-0096,I received a fake SMS asking me to verify my bank account.,Fraud concern
+ADDITIONAL-0097,Someone has accessed my account without my consent.,Fraud concern
+ADDITIONAL-0098,I suspect that a transfer was made by a scammer.,Fraud concern
+ADDITIONAL-0099,I received a suspicious link requesting my banking password.,Fraud concern
+ADDITIONAL-0100,My personal banking details may have been leaked.,Fraud concern
+ADDITIONAL-0101,An unknown person attempted to change my account details.,Fraud concern
+ADDITIONAL-0102,I think I have been tricked by a fake investment scheme.,Fraud concern
+ADDITIONAL-0103,A caller asked me to install an application to secure my account.,Fraud concern
+ADDITIONAL-0104,I received an email pretending to be from my bank.,Fraud concern
+ADDITIONAL-0105,I suspect someone is using my identity to open an account.,Fraud concern
+ADDITIONAL-0106,There is an unfamiliar online purchase on my account.,Fraud concern
+ADDITIONAL-0107,Someone attempted an unauthorised withdrawal from my account.,Fraud concern
+ADDITIONAL-0108,I entered my banking details on a suspicious website.,Fraud concern
+ADDITIONAL-0109,I received a fraudulent payment request.,Fraud concern
+ADDITIONAL-0110,A person claiming to be bank staff asked for my password.,Fraud concern
+ADDITIONAL-0111,I think my account has been taken over by another person.,Fraud concern
+ADDITIONAL-0112,My card details were used for an online transaction I did not approve.,Fraud concern
+ADDITIONAL-0113,I received a suspicious call asking me to transfer money for security.,Fraud concern
+ADDITIONAL-0114,I suspect a fraudulent change to my registered contact details.,Fraud concern
+ADDITIONAL-0115,Someone sent me a fake bank security notification.,Fraud concern
+ADDITIONAL-0116,I believe I am a victim of an online banking scam.,Fraud concern
+ADDITIONAL-0117,My account shows a withdrawal I cannot recognise.,Fraud concern
+ADDITIONAL-0118,A suspicious message requested my account verification code.,Fraud concern
+ADDITIONAL-0119,I think someone has copied my debit card information.,Fraud concern
+ADDITIONAL-0120,I need to report suspected financial fraud.,Fraud concern
+ADDITIONAL-0121,Can I receive my bank statement by email?,Account information
+ADDITIONAL-0122,What is the minimum deposit required to open a savings account?,Account information
+ADDITIONAL-0123,Please explain the interest calculation on my account.,Account information
+ADDITIONAL-0124,I need to know the balance of my savings account.,Account information
+ADDITIONAL-0125,What are the charges for maintaining a current account?,Account information
+ADDITIONAL-0126,How can I obtain a statement covering the last six months?,Account information
+ADDITIONAL-0127,Please explain the debit entries on my account statement.,Account information
+ADDITIONAL-0128,I need an official bank balance confirmation letter.,Account information
+ADDITIONAL-0129,What is the interest rate for a fixed deposit?,Account information
+ADDITIONAL-0130,Where can I find my account number?,Account information
+ADDITIONAL-0131,I want to know the fees for maintaining a savings account.,Account information
+ADDITIONAL-0132,Can you explain the service charges applied last month?,Account information
+ADDITIONAL-0133,I need a transaction history for my account.,Account information
+ADDITIONAL-0134,What is the minimum balance for a current account?,Account information
+ADDITIONAL-0135,How can I get a bank statement for a visa application?,Account information
+ADDITIONAL-0136,Please provide information about fixed deposit rates.,Account information
+ADDITIONAL-0137,I need to understand the interest credited to my account.,Account information
+ADDITIONAL-0138,What are the charges for requesting a printed statement?,Account information
+ADDITIONAL-0139,Can I obtain a confirmation of my account ownership?,Account information
+ADDITIONAL-0140,I want details about the benefits of my savings account.,Account information
+ADDITIONAL-0141,How do I check the service fees charged by the bank?,Account information
+ADDITIONAL-0142,Please clarify the balance shown on my latest statement.,Account information
+ADDITIONAL-0143,I need account details for an official application.,Account information
+ADDITIONAL-0144,What is the monthly maintenance fee for this account type?,Account information
+ADDITIONAL-0145,Can I request an account statement for a specific date range?,Account information
+ADDITIONAL-0146,I want information about savings account interest payments.,Account information
+ADDITIONAL-0147,Please explain the difference between available and current balance.,Account information
+ADDITIONAL-0148,What are the charges for an account confirmation letter?,Account information
+ADDITIONAL-0149,I need to know the current rate for a fixed deposit.,Account information
+ADDITIONAL-0150,How can I obtain my annual account statement?,Account information
+ADDITIONAL-0151,Where is the nearest branch located?,Other / review
+ADDITIONAL-0152,What time does your customer service centre open?,Other / review
+ADDITIONAL-0153,I want to submit feedback about a branch employee.,Other / review
+ADDITIONAL-0154,How do I make an appointment with a relationship manager?,Other / review
+ADDITIONAL-0155,Can you explain the process for opening a new bank account?,Other / review
+ADDITIONAL-0156,Which documents are required to open a savings account?,Other / review
+ADDITIONAL-0157,I would like to speak to someone about your banking services.,Other / review
+ADDITIONAL-0158,How can I find the nearest cash deposit machine?,Other / review
+ADDITIONAL-0159,Please provide the contact details of your head office.,Other / review
+ADDITIONAL-0160,I want to know about the different types of accounts you offer.,Other / review
+ADDITIONAL-0161,How can I submit a formal complaint about branch service?,Other / review
+ADDITIONAL-0162,Does your bank offer services for small businesses?,Other / review
+ADDITIONAL-0163,Where can I find information about your branch network?,Other / review
+ADDITIONAL-0164,I would like to arrange a meeting with a bank officer.,Other / review
+ADDITIONAL-0165,Please explain the process for closing an account.,Other / review
+ADDITIONAL-0166,Can you tell me about your available customer support channels?,Other / review
+ADDITIONAL-0167,I want to enquire about the bank's history.,Other / review
+ADDITIONAL-0168,How can I provide suggestions to improve your service?,Other / review
+ADDITIONAL-0169,I need information about your business banking services.,Other / review
+ADDITIONAL-0170,Please direct me to the department handling general enquiries.,Other / review
+ADDITIONAL-0171,Is there a branch open on Saturdays?,Other / review
+ADDITIONAL-0172,I would like to know about your foreign currency services.,Other / review
+ADDITIONAL-0173,How can I request a brochure about your banking products?,Other / review
+ADDITIONAL-0174,I need help understanding the procedure for changing my account type.,Other / review
+ADDITIONAL-0175,Can I speak with a representative about a general enquiry?,Other / review
+ADDITIONAL-0176,Where can I find the bank's official service information?,Other / review
+ADDITIONAL-0177,I want to know about the facilities available at your branches.,Other / review
+ADDITIONAL-0178,How do I arrange a meeting with a customer service officer?,Other / review
+ADDITIONAL-0179,Please tell me the procedure for updating my personal details at a branch.,Other / review
+ADDITIONAL-0180,I have a general question about the bank's customer service.,Other / review

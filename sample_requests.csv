@@ -1,0 +1,13 @@
+request_id,request_text,channel,received_at
+REQ-1001,"I see an unauthorized card transaction that I did not make.",Mobile app,2026-12-08 09:12
+REQ-1002,"My online banking login is locked and I cannot access my account.",Web,2026-12-08 09:25
+REQ-1003,"My transfer to a beneficiary has not arrived.",Call centre,2026-12-08 10:05
+REQ-1004,"My debit card was stolen and I need help immediately.",Branch,2026-12-08 10:32
+REQ-1005,"Please explain the monthly account maintenance fee.",Email,2026-12-08 11:10
+REQ-1006,"I think this message is a phishing scam.",Mobile app,2026-12-08 11:45
+REQ-1007,"ATM cash withdrawal failed but my balance was reduced.",Call centre,2026-12-08 12:20
+REQ-1008,"Please send information about how to download my statement.",Email,2026-12-08 13:05
+REQ-1009,"I cannot receive my OTP to sign in.",Web,2026-12-08 13:40
+REQ-1010,"I have a question about the interest rate on my savings account.",Branch,2026-12-08 14:15
+REQ-1011,"There is an unknown transaction on my account.",Mobile app,2026-12-08 14:42
+REQ-1012,"My card is blocked and a payment failed.",Call centre,2026-12-08 15:00
