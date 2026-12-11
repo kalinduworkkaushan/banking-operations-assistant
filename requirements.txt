@@ -1,3 +1,7 @@
-streamlit>=1.40
+fastapi
+uvicorn[standard]
 pandas>=2.2
+scikit-learn
+joblib
+streamlit>=1.40
 openpyxl>=3.1
